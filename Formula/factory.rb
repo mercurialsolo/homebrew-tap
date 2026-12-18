@@ -1,28 +1,28 @@
 class Factory < Formula
   desc "Command-line client for your factory: submit work, follow tasks, answer questions"
   homepage "https://github.com/mercurialsolo/factory-releases"
-  version "0.3.0"
+  version "0.3.1"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/mercurialsolo/factory-releases/releases/download/v0.3.0/factory-0.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "b6d64491db40d37a711d5e9dbdcd63fc2072b385744a531ac5e60c16354193c2"
+      url "https://github.com/mercurialsolo/factory-releases/releases/download/v0.3.1/factory-0.3.1-aarch64-apple-darwin.tar.gz"
+      sha256 "4e25ffdb9d4430e7bc8359970b97260f5014948a5e61877d002f1963ee611b89"
     end
     on_intel do
-      url "https://github.com/mercurialsolo/factory-releases/releases/download/v0.3.0/factory-0.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "00013ad93bded0d3a3322a39482962461e8439fb52e54cf246ab8dd4eb19e70b"
+      url "https://github.com/mercurialsolo/factory-releases/releases/download/v0.3.1/factory-0.3.1-x86_64-apple-darwin.tar.gz"
+      sha256 "63f5850daa3bc00146f97da6c1a83eecb514764162c9f6428236b6e63e12f490"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mercurialsolo/factory-releases/releases/download/v0.3.0/factory-0.3.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "8a6d742684d263280e10c68b74e1b341b0019600dfd1f8befdc68645d6f38d7b"
+      url "https://github.com/mercurialsolo/factory-releases/releases/download/v0.3.1/factory-0.3.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "fa75dbdb6004c04633c9ec01993e75169c61f331bf986c906f5147db85aa5ed1"
     end
     on_intel do
-      url "https://github.com/mercurialsolo/factory-releases/releases/download/v0.3.0/factory-0.3.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "23151c153c75705f3cd1b6b75674bc6d019054bac170b51bb07b3739e08b53bf"
+      url "https://github.com/mercurialsolo/factory-releases/releases/download/v0.3.1/factory-0.3.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "1eff61e7016b9e4dfb08fafb216a0eca43d8af399aab38079345b9d37db2c192"
     end
   end
 
